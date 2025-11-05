@@ -2,6 +2,10 @@
 
 A Model Context Protocol server that provides web content fetching capabilities. This server enables LLMs to retrieve and process content from web pages, converting HTML to markdown for easier consumption.
 
+<a href="https://glama.ai/mcp/servers/@aglolz/mcp-fetch">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@aglolz/mcp-fetch/badge" alt="Fetch Server MCP server" />
+</a>
+
 > [!CAUTION]
 > This server can access local/internal IP addresses and may represent a security risk. Exercise caution when using this MCP server to ensure this does not expose any sensitive data.
 
